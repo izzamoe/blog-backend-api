@@ -1,0 +1,14 @@
+node_modules
+dist
+coverage
+.env
+*.log
+.git
+.gitignore
+.vscode
+.DS_Store
+README.md
+CHECKLIST.md
+test-api.sh
+postman_collection.json
+task.md
